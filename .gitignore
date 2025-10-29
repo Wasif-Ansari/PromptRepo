@@ -1,0 +1,56 @@
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+.next/
+out/
+build/
+dist/
+
+# Local env files
+.env
+.env.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Editor directories and files
+.vscode/
+.idea/
+.history/
+
+# macOS
+.DS_Store
+
+# TypeScript
+*.tsbuildinfo
+
+# Prisma
+/prisma/dev.db
+/prisma/migrations/
+prisma/.env
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Build caches
+.parcel-cache/
+.cache/
+
+# Vercel / deployment
+.vercel/
+.vercel_build_output/
+
+# Misc
+*.log
+*.tgz
+yarn.lock
+package-lock.json
+pnpm-lock.yaml
